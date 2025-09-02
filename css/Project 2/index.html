@@ -1,0 +1,109 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cashify</title>
+  <meta name="description" content="Minimal Cashify-style landing page demo" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <h1 style="margin:0">Cashify Demo</h1>
+          <div class="small muted">Buy, sell & repair gadgets</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Sell</a></li>
+          <li><a href="#">Buy</a></li>
+          <li><a href="#">Stores</a></li>
+          <li><a href="#">Repairs</a></li>
+          <li><a href="#">Refurbished</a></li>
+        </ul>
+      </nav>
+      <div style="display:flex;gap:8px;align-items:center">
+        <a class="small muted" href="#">Select City</a>
+        <a class="cta" href="#">Sell Now</a>
+        <button class="menu-btn" aria-label="menu" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <span class="kicker">Sell your phone</span>
+        <h2>Get instant cash for your old phone — pickup from your doorstep</h2>
+        <p>Find the best resale price for your phone within seconds. Transparent pricing, instant payment and free pickup.</p>
+        <div class="search">
+          <input type="text" placeholder="Search model (eg. iPhone 12, Galaxy S21...)" />
+          <button>Check Price</button>
+        </div>
+        <div class="grid" style="margin-top:20px">
+          <div class="card"><div class="thumb">📱</div><div><h4>iPhone 12</h4><p class="small muted">Sell from ₹12,500</p></div></div>
+          <div class="card"><div class="thumb">📱</div><div><h4>Samsung Galaxy S21</h4><p class="small muted">Sell from ₹9,300</p></div></div>
+          <div class="card"><div class="thumb">💻</div><div><h4>MacBook Pro</h4><p class="small muted">Sell from ₹45,000</p></div></div>
+        </div>
+        <div class="stores">
+          <div class="store-card"><div style="font-size:28px">🏬</div><div><div style="font-weight:700">200+ Experience Centres</div><div class="small muted">Visit any store or request a pickup</div></div></div>
+          <div class="store-card"><div style="font-size:28px">⭐</div><div><div style="font-weight:700">4.5+ Star Ratings</div><div class="small muted">Trusted by lakhs of users</div></div></div>
+        </div>
+      </div>
+      <aside class="price-box">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><rect width='100%' height='100%' fill='%23eef2ff' rx='16'/><text x='50%' y='55%' font-size='28' text-anchor='middle' fill='%230b5cff' font-family='Inter'>iPhone</text></svg>" alt="phone">
+        <div class="price-row">
+          <div><div class="small muted">Estimated price</div><div class="price">₹12,500</div></div>
+          <div><button class="sell-btn">Sell Now</button></div>
+        </div>
+        <div class="small muted">Free doorstep pickup • Instant payment • 7-day returns on refurbished</div>
+      </aside>
+    </section>
+
+    <!-- REFURBISHED -->
+    <section style="margin-top:28px">
+      <h3 style="margin:0 0 12px">Buy Refurbished Devices</h3>
+      <div class="grid">
+        <div class="card"><div class="thumb">📦</div><div><h4>Refurb iPhone 13</h4><p class="small muted">From ₹29,999 • 6-month warranty</p></div></div>
+        <div class="card"><div class="thumb">💻</div><div><h4>MacBook Air</h4><p class="small muted">From ₹59,999 • Grade A</p></div></div>
+        <div class="card"><div class="thumb">🎧</div><div><h4>Marshall Speaker</h4><p class="small muted">Discount ₹7,400</p></div></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="quote"><div style="font-weight:700">"Quick payout — great service"</div><div class="small muted">— Tarun, New Delhi</div></div>
+      <div class="quote"><div style="font-weight:700">"Sold my phone in 10 minutes"</div><div class="small muted">— Karan, Gurgaon</div></div>
+      <div class="quote"><div style="font-weight:700">"Free pickup & instant payment"</div><div class="small muted">— Vinit, Pune</div></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div style="display:flex;justify-content:space-between;gap:20px;align-items:flex-start;flex-wrap:wrap">
+        <div><div style="font-weight:700">Cashify Demo</div><div class="small muted">Buy • Sell • Repair</div></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div class="small muted">About</div>
+          <div class="small muted">Careers</div>
+          <div class="small muted">Contact</div>
+          <div class="small muted">Terms</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function toggleMenu(){
+      const nav = document.querySelector('nav ul');
+      if(!nav) return;
+      nav.style.display = (nav.style.display==='flex') ? 'none' : 'flex';
+    }
+  </script>

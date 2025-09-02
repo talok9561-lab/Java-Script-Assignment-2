@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Question 1</h1>
+    <p><b>Flex Row</b></p>
+    <li>flex-row: Items are placed horizontally (left → right).</li>
+    <li>flex-row: The main axis is horizontal.</li>
+    <li>flex-row: The cross axis is vertical (top ↕ bottom).</li>
+    <li>justify-content → aligns items horizontally</li>
+    <li>align-items → aligns items vertically</li>
+    <p><b>Flex coloum</b></p>
+    <li>flex-column: Items are placed vertically (top → bottom).</li>
+    <li>flex-column: The main axis is vertical.</li>
+    <li>flex-column: The cross axis is horizontal (left ↔ right)</li>
+    <li>justify-content → aligns items vertically</li>
+    <li>align-items → aligns items horizontally</li>
+
+    <h2>Question2 ; Explain Inline, Internal And External Stylesheet</h2>
+    <p><b>1.Inline Stylesheet</b></p>
+    <li>Written directly inside an element’s style attribute in HTML.</li>
+    <li>Applies styles to a single element only</li>
+    <li>Example.</li>
+    <p>
+        <p style="color: red; font-size: 18px;">Inline styled text</p>
+    </p>
+    <p><b>2. Internal Stylesheet</b></p>
+    <li>Defined inside a style tag within the head section of an HTML document.</li>
+    <li>Styles apply to that specific page only.</li>
+    <li>Example:</li>
+    <p>
+        <head>
+  <style>
+    p { color:black; font-size: 18px; }
+  </style>
+</head>
+        </p>
+        <p><b>3. External Stylesheet</b></p>
+        <li>Written in a separate .css file and linked using <link> in the HTML <head></head></li>
+        <li>Styles can be applied to multiple pages at once.</li>
+        <h2>Question 3; Justify-content allows you to do what?</h2>
+
+        <p>justify-content is used to align flex items along the main axis of a flex container.</p>
+        <li>If flex-direction: row → it controls horizontal alignment.</li>
+        <li>If flex-direction: column → it controls vertical alignment.</li>
+        <p>Common values:</p>
+        <li>flex-start → items packed at the start</li>
+        <li>flex-end → items packed at the end</li>
+        <li>center → items centered</li>
+        <li>space-between → equal space between items</li>
+        <li>space-around → equal space around items</li>
+        <li>space-evenly → equal space before, between, and after items</li>
+        <h2>Question 4; Difference between absolute and relative position ?</h2>
+        <p><b>1.absolute position</b></p>
+        <li>The element is positioned relative to the nearest positioned ancestor (an ancestor with position: relative, absolute, or fixed).</li>
+        <li>If no such ancestor exists, it positions relative to the document <html> (viewport).</li>
+        <li>It is removed from the normal document flow, so it does not take up space.</li>
+        <p><b>2. relative positions</b></p>
+        <li>The element is positioned relative to its normal position in the document flow.</li>
+        <li>It still occupies its original space, but you can shift it using top, left, right, or bottom</li>
+        <p>relative:keeps the element in the flow and moves it relative to itself.
+
+</p>
+<p>absolute; removes the element from flow and positions it relative to the nearest positioned ancestor</p>
+<h2>Question 5 ; What is z-index in CSS ?</h2>
+<p><b>z-index is a CSS property that controls the stacking order of elements along the z-axis (front-to-back).</b></p>
+<li>Elements with a higher z-index value appear in front of elements with a lower value.</li>
+<li>It only works on elements with a positioning property (relative, absolute, fixed, or sticky) — not on elements with the default static position.</li>
+<h2>Question 6 What is the difference between margin and padding in CSS?</h2>
+    <p><b>1. Margin</b></p>
+    <li>The outer space around an element.</li>
+    <li>Creates distance between the element and other elements.</li>
+    
+    <p><b>2. Padding</b></p>
+    <li>The inner space between the element’s content and its border.</li>
+    <li>Increases the clickable or visual area inside the element.</li>
+    <p><b> Short Answer:</b></p>
+    <li>Margin is the space outside an element (between elements), while Padding is the space inside an element (between content and border)</li>
+
+
+       
+
+
+
+
+  
+</body>
+</html>

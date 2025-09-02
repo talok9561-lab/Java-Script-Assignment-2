@@ -1,0 +1,27 @@
+  h1{
+        color: red;
+    }
+    
+    H2{
+        color: green;
+    }
+    h2 text{
+        color: black;
+
+    }
+         
+    h3 text{
+        color: red;
+    }
+    h3 text body{
+         color: brown;
+    }
+    a{
+        color: brown;
+        text-decoration: none;
+        background-color: yellow;
+    }
+    p2{
+        background-color: yellow;
+    }
+    

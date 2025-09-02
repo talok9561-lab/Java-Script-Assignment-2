@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Colorful CSS Pie Chart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f4;
+      padding: 50px;
+    }
+
+    .pie {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: conic-gradient(
+        #ff4d4d 0% 40%,     /* Red: 40% */
+        #4da6ff 40% 70%,    /* Blue: 30% */
+        #ffe066 70% 100%    /* Yellow: 30% */
+      );
+      margin: 0 auto 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .legend {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .color-box {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+    }
+
+    .red { background: #ff4d4d; }
+    .blue { background: #4da6ff; }
+    .yellow { background: #ffe066; }
+  </style>
+</head>
+<body>
+
+  <h2>Pie Chart Representation</h2>
+  <div class="pie"></div>
+
+  <div class="legend">
+    <div class="legend-item">
+      <div class="color-box red"></div>
+      <span>Red - 40%</span>
+    </div>
+    <div class="legend-item">
+      <div class="color-box blue"></div>
+      <span>Blue - 30%</span>
+    </div>
+    <div class="legend-item">
+      <div class="color-box yellow"></div>
+      <span>Yellow - 30%</span>
+    </div>
+  </div>
+
+</body>
+</html>

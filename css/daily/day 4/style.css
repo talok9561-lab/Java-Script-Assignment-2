@@ -1,0 +1,32 @@
+.main{
+    display:flex;
+    width: 150px;
+    height: 400px;
+    border: 2px solid red;
+    align-items: end;
+    /*align-item: end ; */
+    flex-wrap: wrap;
+    align-content:space-between;
+    background-image:url(Annotation\ 2025-07-23\ 023950.png)
+}
+
+
+.card1{
+    
+    height: 50px;
+    width: 50px;
+    background-color: green;
+
+}
+.card2{
+    
+    height: 50px;
+    width: 50px;
+    background-color:blueviolet;
+   /*align-self: center;*/
+}
+.card3{
+    
+    height: 50px;
+    width: 50px;
+    background-color: brown;

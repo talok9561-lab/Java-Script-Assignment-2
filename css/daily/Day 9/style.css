@@ -1,0 +1,53 @@
+/* div~p{
+    background-color: brown;
+
+} */
+/* p::first-letter {
+
+    font-size: 80px;
+}
+::marker {
+    font-size: 20pxpx;
+    color:black;
+} */
+ div {
+    height: 200px ;
+    width: 200px;
+    background-color: chocolate;
+    animation-name: alok;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    position: absolute;
+
+
+ }
+ @keyframes alok {
+    0%{
+background-color: yellow;
+left: 0px;
+top: 0px;
+    }
+25%{
+    background-color: blue;
+    left: 300px;
+    top: 0px;
+    
+}    
+50%{
+    background-color:black;
+    left: 300px;
+    top: 300px;
+    
+}
+75%{
+    background-color:red;
+    left: 0px;
+    top: 300px;
+}
+100%{
+    background-color: brown;
+    left: 0px;
+    top: 0px;
+}
+ }
+

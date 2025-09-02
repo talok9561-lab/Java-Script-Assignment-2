@@ -1,0 +1,178 @@
+/* Reset some basics */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:#0f111a;
+  --card:#1f2235;
+  --text:#e8eafc;
+  --accent:#6c63ff;
+  --radius:12px;
+  --transition:.3s ease;
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Header */
+.site-header {
+  background: rgba(15,17,26,.9);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: var(--text);
+  position: relative;
+  padding: 4px 6px;
+}
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width var(--transition);
+}
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  padding: 6rem 0;
+  text-align: center;
+  background: linear-gradient(135deg,#1f2235 0%,#0f111a 70%);
+  border-radius: var(--radius);
+  margin-bottom: 3rem;
+}
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: .5rem;
+}
+.hero p {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+.btn {
+  display: inline-block;
+  padding: .75rem 1.5rem;
+  background: var(--accent);
+  color: white;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: filter var(--transition);
+}
+.btn:hover {
+  filter: brightness(1.1);
+}
+
+/* Projects */
+.projects h2,
+.about h2,
+.contact h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.project-card {
+  background: var(--card);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.project-card h3 {
+  margin-bottom: .5rem;
+}
+.project-card p {
+  font-size: .9rem;
+  margin-bottom: 1rem;
+}
+.small-btn {
+  display: inline-block;
+  padding: .4rem .9rem;
+  background: transparent;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--accent);
+  font-size: .75rem;
+  font-weight: 600;
+  transition: background var(--transition), color var(--transition);
+}
+.small-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(108,99,255,.25);
+}
+
+/* About / Contact */
+.about,
+.contact {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin: 2rem 0;
+}
+.about p,
+.contact p {
+  max-width: 700px;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem 0;
+  font-size: .85rem;
+  background: rgba(15,17,26,.9);
+}
+
+/* Responsive tweaks */
+@media (max-width: 800px) {
+  .hero h2 {
+    font-size: 2rem;
+  }
+  .nav {
+    display: none; /* for a simple version; add hamburger later */
+  }
+}

@@ -1,0 +1,12 @@
+p{height: 400px;
+    width: 400px;
+    background-color: brown;
+     border-radius: 50%; 
+    background-image: url(./image.web.png);
+    background: repeat: no-repeat
+    background-position: center;
+    background-size:cover;
+    background-repeat:no-repeat
+
+    
+}

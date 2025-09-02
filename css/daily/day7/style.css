@@ -1,0 +1,84 @@
+  /* #card1 {
+   height: 300px;
+    width: 300px;
+    margin: 50px;
+    background-color: aqua;
+    transition-duration: 5s;
+    transform-style: preserve-3d;
+    perspective: 1000px  
+
+}
+#card1:hover {
+    background-color: brown;
+    
+    transform: rotateZ(30deg);
+    
+}
+.alok {
+   height: 300px;
+    width: 300px;
+    margin: 50px;
+    background-color: aqua;
+    transition-duration: 5s;
+    transform-style: preserve-3d;
+    perspective: 1000px  
+
+}
+div:hover {
+    background-color: brown;
+    
+    transform: rotatex(180deg);
+    
+}
+.skew1{
+   height: 300px;
+    width: 300px;
+    margin: 50px;
+    background-color: aqua;
+    transition-duration: 5s;
+    transform-style: preserve-3d;
+    perspective: 1000px  
+
+}
+.skew1:hover {
+    background-color: brown;
+    
+    transform: skew(30deg); 
+}  */
+.main {
+  height: 400px;
+    width: 400px;
+    margin: 100px;
+    background-color: aqua;
+    perspective: 1000px;
+}
+
+.card {
+    width:100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+}
+.main:hover .card {
+    transform: rotateY(180deg);
+
+}
+.cards{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    backface-visibility: hidden;
+    border-radius: 20px;
+}
+.front {
+    background-color: rgb(111, 139, 139);
+    transform: rotateY(180deg);
+}
+.back {
+    background-size: 50px;
+background-color: rgb(57, 57, 90);
+font-size:larger;
+}
+

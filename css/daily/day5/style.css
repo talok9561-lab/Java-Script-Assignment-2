@@ -1,0 +1,23 @@
+.main{
+    display: grid;
+    grid-template-columns: 200px 300px 400px ;
+    column-gap: 50px;
+    row-gap: 80px;
+}
+
+
+
+
+.card{
+    padding: 50px;
+    background-color: antiquewhite ;
+    border: 2px solid black;
+
+}
+
+
+
+
+
+
+

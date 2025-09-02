@@ -1,0 +1,26 @@
+div{
+    height: 300px;
+    width: 300px;
+    margin: 50px;
+    transform: skew(60deg);
+    background-color: aqua;
+    background-image:repeating-conic-gradient(
+    red 0%,
+    red 10%,
+    blue 0%,
+    blue 20%,
+    black 20%,
+    black 30%);
+
+
+}
+.transform {
+    height: 300px;
+    width: 300px;
+    margin: 50px;
+    background-color: aqua;
+    transform: scale (0.);
+
+
+
+}

@@ -1,0 +1,37 @@
+.card1{
+    height: 200px;
+    width: 250px;
+    background-color: rgb(212, 207, 207);
+    border: 2px solid black;
+    right: 150px;
+    position: absolute;
+    z-index: -1;
+    top: 80px;
+    
+
+}
+
+.card2{
+    height: 200px;
+    width: 250px;
+    background-color: brown;
+    border: 2px solid rgb(82, 82, 82);
+    right: 250px;
+    position: absolute;
+    z-index: -2;
+    top: 150px;
+    visibility: hidden;
+}
+
+.card3{
+    height: 200px;
+    width: 250px;
+    background-color: rgb(124, 19, 19);
+    border: 2px solid rgb(29, 24, 75);
+    right: 350px;
+    position: absolute;
+    z-index: -3;
+    top: 250px;
+    
+
+}

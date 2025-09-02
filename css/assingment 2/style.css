@@ -1,0 +1,146 @@
+body{
+    background-image: url("https://tse4.mm.bing.net/th?id=OIP.xddyM5Z5llwe5nz0xAnhvAHaD_&pid=Api&P=0&h=180");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 20px;
+    margin: 20px;
+    border-width: 7px;
+    border-style: solid;
+    border-color: rgb(88,240, 61);
+    border-image: initial;
+}
+.Dhaba {
+    height: 150px;
+    width: 350px;
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+    border-width:7px ;
+    border-style: solid;
+    border-color: red;
+    border-image: initial;
+
+}
+.Menu {
+    color: wheat;
+    padding-left: 10px;
+    background-color: black;
+    height: 100px;
+    width: 300px;
+    margin: auto;
+    margin-top: -140px;
+    border-radius: 8px;
+    border-width: 7px;
+    border-style: solid;
+    border-color: red;
+}
+.email {
+    color: white;
+    background-color: black;
+    height: 200px;
+    width: 360px;
+    padding-left: 20px;
+    margin: auto;
+    margin-right: 0px;
+    margin-top: -140px;
+    border-radius: 8px;
+    border-width: 7px;
+    border-style: solid;
+    border-color: red;
+}
+.Offer {
+    display: inline-block;
+    margin-top: 120px;
+}
+.Offer {
+    margin-right: 600px;
+    border-radius: 8px;
+    border-width: 7px;
+    border-style: solid;
+    border-color: grey;
+    width: 400px;
+    height: 250px;
+    text-align: center;
+    padding-top: 50px;
+    background-color: aqua;
+    border-radius: 50%;
+    padding-top: 120px;
+  
+}
+.form {
+    color: red;
+    padding-top: -149;
+    border-width: 7px;
+    border-color: red;
+    border-style: dashed;
+    margin-left: 614px;
+    text-align: center;
+    display: inline-block;
+    margin-top: -435px;
+
+
+}
+.Menu {
+    margin-left: 450px;
+    color: white;
+    background-color: black;
+    font-weight: normal;
+    height: 100px;
+    width: 300px;
+    font-style: italic;
+    text-align: center;
+    border-width: 7px;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: red;
+    margin-top: 60px;
+}
+.Card1{
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    text-align: center;
+    text-align: center;
+    border-radius: 45px;
+    border-color: green;
+    border-width: 7px;
+    border-style: solid;
+    color: blue;
+    font-weight: bold;
+}
+.Card2{
+     display: inline-block;
+    height: 300px;
+    width: 300px;
+    margin: 80px;
+    background-color: aqua;
+    text-align: center;
+    text-align: center;
+    border-radius: 45px;
+    border-color: green;
+    border-width: 7px;
+    border-style: solid;
+    color: blue;
+    font-weight: bold;
+}
+.card3{
+     display: inline-block;
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    text-align: center;
+    border-radius: 45px;
+    border-color: green;
+    border-width: 7px;
+    border-style: solid;
+    color: blue;
+    font-weight: bold;
+}
+.main {
+    margin-left: 50px;
+}
+.main {
+    margin-left: 50px;
+}
